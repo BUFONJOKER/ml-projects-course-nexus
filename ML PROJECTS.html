@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Mega Projects</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        header {
+            background-color: #0056b3;
+            color: white;
+            padding: 20px 30px;
+            border-radius: 8px 8px 0 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .project {
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        .project:last-child {
+            border-bottom: none;
+        }
+        .project h2 {
+            color: #0056b3;
+            font-size: 1.8em;
+            margin-top: 0;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+        }
+        .project h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        .project p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+        .deliverables {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            padding: 15px 20px;
+        }
+        .note {
+            font-weight: bold;
+            color: #D9534F; /* Red color for warning */
+            font-size: 1.1em;
+            border: 1px solid #D9534F;
+            padding: 10px;
+            background-color: #fff8f8;
+            border-radius: 5px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #0056b3;
+            color: #ffffff;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 1em;
+            margin-top: 10px;
+            text-align: center;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #004494; /* Darker blue on hover */
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Machine Learning Mega Projects</h1>
+        </header>
+
+        <div class="project">
+            <h2>Project 1: Customer Churn Prediction (Classification)</h2>
+            <p>
+                <strong>Objective:</strong> Build a model to predict which customers are likely to leave a telecom company (churn). This is a classic business problem for a classification model.
+            </p>
+            
+            <p><strong>Dataset:</strong></p>
+            <a href="https://www.kaggle.com/datasets/blastchar/telco-customer-churn" class="btn" target="_blank" rel="noopener noreferrer">
+                Download Telco Churn Dataset
+            </a>
+
+            <h3>Key Concepts to Apply:</h3>
+            <ul>
+                <li><strong>EDA:</strong> Analyze which features (like contract type, monthly charges, tenure) most affect churn.</li>
+                <li><strong>Models:</strong> You must train, evaluate, and compare all four:
+                    <ul>
+                        <li>Logistic Regression</li>
+                        <li>Decision Tree</li>
+                        <li>Random Forest</li>
+                        <li>XGBoost</li>
+                    </ul>
+                </li>
+                <li><strong>Evaluation:</strong> Focus heavily on the <strong>Confusion Matrix</strong>. Analyze Accuracy, Precision, Recall, and F1-Score for each model and explain which model is best and *why*.</li>
+            </ul>
+
+            <div class="deliverables">
+                <h3>Required Files for Submission:</h3>
+                <ol>
+                    <li><code>churn_eda.ipynb</code>: A Jupyter Notebook containing all your Exploratory Data Analysis.</li>
+                    <li><code>churn_model_training.ipynb</code>: A clean Jupyter Notebook showing data preprocessing and model training.</li>
+                    <li><code>churn_report.docx</code>: A 2-page Word document.</li>
+                    <li><strong>(NEW)</strong> A link to a public <strong>GitHub repository</strong> containing all your project files (notebooks, report, etc.).</li>
+                </ol>
+                <p class="note">
+                    <strong>Report Warning:</strong> Your report must be in your **own words**. DO NOT use AI (like ChatGPT) to write it. Explain what you did, what your results mean (e.g., "Random Forest was 80% accurate"), and most importantly, **what you learned** from this project.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>Project 2: Customer Segmentation (Clustering)</h2>
+            <p>
+                <strong>Objective:</strong> You are a marketing analyst. Your goal is to find different groups (segments) of customers in a mall based on their income and spending habits. This is an unsupervised learning problem.
+            </p>
+            
+            <p><strong>Dataset:</strong></p>
+            <a href="https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python" class="btn" target="_blank" rel="noopener noreferrer">
+                Download Mall Customer Dataset
+            </a>
+
+            <h3>Key Concepts to Apply:</h3>
+            <ul>
+                <li><strong>EDA:</strong> Visualize the data to see if you can spot any natural groups.</li>
+                <li><strong>K-Means Clustering:</strong> Use the "Elbow Method" to find the best number of clusters (k).</li>
+                <li><strong>PCA (if needed):</strong> If you use a dataset with many features, use PCA to reduce them to 2 components for visualization.</li>
+                <li><strong>Visualization:</strong> Create a final scatter plot that shows your data points colored by their assigned cluster.</li>
+            </ul>
+
+            <div class="deliverables">
+                <h3>Required Files for Submission:</h3>
+                <ol>
+                    <li><code>segmentation_eda.ipynb</code>: A Jupyter Notebook for your EDA and finding the best 'k' value.</li>
+                    <li><code>segmentation_model_training.ipynb</code>: A Jupyter Notebook showing the final K-Means model and visualization.</li>
+                    <li><code>segmentation_report.docx</code>: A 2-page Word document.</li>
+                    <li><strong>(NEW)</strong> A link to a public <strong>GitHub repository</strong> containing all your project files.</li>
+                </ol>
+                <p class="note">
+                    <strong>Report Warning:</strong> Your report must be in your **own words**. DO NOT use AI. Explain your process, describe the customer segments you found (e.g., "Cluster 1 is high income but low spending"), and **what you learned** about unsupervised learning.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <h2>Project 3: Credit Card Fraud Detection (Anomaly Detection)</h2>
+            <p>
+                <strong>Objective:</strong> Build a model that can detect fraudulent credit card transactions. This dataset is highly **imbalanced**, which makes it a special challenge.
+            </p>
+            
+            <p><strong>Dataset:</strong></p>
+            <a href="https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud" class="btn" target="_blank" rel="noopener noreferrer">
+                Download Fraud Detection Dataset
+            </a>
+
+            <h3>Key Concepts to Apply:</h3>
+            <ul>
+                <li><strong>EDA:</strong> Show how imbalanced the data is (e.g., 99.8% normal vs. 0.2% fraud).</li>
+                <li><strong>Handling Imbalance:</strong> You can try to solve this as a classification problem (using Random Forest or XGBoost).</li>
+                <li><strong>Anomaly Detection (Alternative):</strong> You can also treat this as an anomaly problem using <strong>K-Means</strong>.</li>
+                <li><strong>Evaluation:</strong> Accuracy is a USELESS metric here. You must focus **100% on the Confusion Matrix**. Your main goal is high **Recall**.</li>
+            </ul>
+
+            <div class="deliverables">
+                <h3>Required Files for Submission:</h3>
+                <ol>
+                    <li><code>fraud_eda.ipynb</code>: A Jupyter Notebook showing your analysis of the imbalanced data.</li>
+                    <li><code>fraud_model_training.ipynb</code>: A Jupyter Notebook showing your chosen model and its final Confusion Matrix.</li>
+                    <li><code>fraud_report.docx</code>: A 2-page Word document.</li>
+                    <li><strong>(NEW)</strong> A link to a public <strong>GitHub repository</strong> containing all your project files.</li>
+                </ol>
+                <p class="note">
+                    <strong>Report Warning:</strong> Your report must be in your **own words**. DO NOT use AI. Explain *why* accuracy is a bad metric for this problem, what your Confusion Matrix results mean, and **what you learned** about handling real-world imbalanced data.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
